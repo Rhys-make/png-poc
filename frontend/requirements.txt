@@ -1,0 +1,10 @@
+# 本项目为 Vue3 + Pinia + Vue Router 前端项目
+# 如需本地开发，请确保已安装 Node.js 和 npm
+# 依赖包通过 package.json 管理，以下为主要依赖说明：
+
+# node >= 16.0.0
+# npm >= 7.0.0
+# vite
+# vue@3
+# vue-router@4
+# pinia 
